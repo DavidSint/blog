@@ -113,7 +113,7 @@ const posts = (await getCollection("blog"))
 
               return (
                 <li>
-                  <a href={`/${post.slug}/`}>
+                  <a href={`/${post.id}/`}>
                     {image ? image : ""}
                     <h4
                       class="title"
